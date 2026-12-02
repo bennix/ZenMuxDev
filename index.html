@@ -427,7 +427,7 @@
             <h2 data-i18n="release.title">3.14.46，微信里的 AI，也能操作电脑。</h2>
             <p class="prose" data-i18n="release.lede">2026-12-03 发布。电脑控制统一迁移至 Cua Driver 0.71.1，微信接入同一主 Agent 和任务通信通道。无需另外配置控制模型。</p>
             <div class="release-grid">
-              <article class="release-card"><h3 data-i18n="release.newWork.title">统一电脑控制引擎</h3><p data-i18n="release.newWork.text">macOS、Windows、Linux 统一采用 Cua Driver；按窗口观察、使用控件标识操作，保留原有电脑控制入口与系统授权。</p></article>
+              <article class="release-card"><h3 data-i18n="release.newWork.title">统一电脑控制引擎</h3><p data-i18n="release.newWork.text">macOS、Windows、Linux 统一采用 Cua Driver；按窗口观察、使用控件标识操作。修复 Linux 原生 Wayland 后端选择，保留原有电脑控制入口与系统授权。</p></article>
               <article class="release-card"><h3 data-i18n="release.newEngineering.title">在微信发起电脑任务</h3><p data-i18n="release.newEngineering.text">发送 /computer on 开启当前本地工作区，再发 /computer 打开计算器并计算 12×8。开关与桌面共享；/电脑 为中文别名。</p></article>
               <article class="release-card"><h3 data-i18n="release.newBrowser.title">过程可查，也能中途引导</h3><p data-i18n="release.newBrowser.text">/status 查询进度，/guide 补充要求，/computer stop 停止当前任务。继续沿用原有批准询问与显式任务 Yolo，不自动提升权限。</p></article>
               <article class="release-card"><h3 data-i18n="release.newEconomy.title">少读重复内容，失败不盲重试</h3><p data-i18n="release.newEconomy.text">按需读取工具定义、局部界面与变化内容；支持批量已知操作。遇到中断或结果不明，先观察再决定，不自动重放点击。实际 Token 节省尚未测量。</p></article>
@@ -874,7 +874,7 @@
             "workflow.review": "审查改动",
             "workflow.ship": "检查与发布",
             "release.newWork.title": "统一电脑控制引擎",
-            "release.newWork.text": "macOS、Windows、Linux 统一采用 Cua Driver；按窗口观察、使用控件标识操作，保留原有电脑控制入口与系统授权。",
+            "release.newWork.text": "macOS、Windows、Linux 统一采用 Cua Driver；按窗口观察、使用控件标识操作。修复 Linux 原生 Wayland 后端选择，保留原有电脑控制入口与系统授权。",
             "release.newEngineering.title": "在微信发起电脑任务",
             "release.newEngineering.text": "发送 /computer on 开启当前本地工作区，再发 /computer 打开计算器并计算 12×8。开关与桌面共享；/电脑 为中文别名。",
             "release.newBrowser.title": "过程可查，也能中途引导",
@@ -1129,7 +1129,7 @@
             "workflow.review": "Review changes",
             "workflow.ship": "Check and ship",
             "release.newWork.title": "One computer-control engine",
-            "release.newWork.text": "macOS, Windows and Linux use Cua Driver for window observations and element-based actions, retaining the existing control entry and OS permissions.",
+            "release.newWork.text": "macOS, Windows and Linux use Cua Driver for window observations and element-based actions. Native Wayland backend selection is fixed; existing control entries and OS permissions remain.",
             "release.newEngineering.title": "Start computer tasks in Weixin",
             "release.newEngineering.text": "Send /computer on for the current local workspace, then /computer Open Calculator and calculate 12×8. The switch is shared with desktop; /电脑 is the Chinese alias.",
             "release.newBrowser.title": "Inspect progress and guide the work",
