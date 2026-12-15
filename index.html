@@ -333,6 +333,9 @@
       .workflow-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; padding: 0; gap: 1px; background: var(--line); border: 1px solid var(--line); }
       .workflow-steps li { background: var(--ink); padding: 18px; display: flex; gap: 14px; align-items: baseline; }
       .workflow-steps span { color: var(--brass); }
+      .voice-preview { max-width: 740px; margin: 28px 0 0; }
+      .voice-preview img { display: block; width: 100%; height: auto; border-radius: 13px; }
+      .voice-preview figcaption { color: var(--muted); font-size: 14px; margin-top: 12px; }
       .release-history { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 22px; }
       .release-history summary { cursor: pointer; color: var(--brass); padding: 8px 0; }
       .release-history .release-grid { margin-top: 22px; }
@@ -356,7 +359,7 @@
         </a>
         <nav aria-label="主导航" data-i18n-aria-label="nav.aria">
           <a href="#features" data-i18n="nav.features">产品特点</a>
-          <a href="#release" data-i18n="nav.release">3.14.46 更新</a>
+          <a href="#release" data-i18n="nav.release">3.14.48 更新</a>
           <a href="#download" class="cta" data-i18n="nav.download">下载</a>
           <a href="https://github.com/bennix/ZCode" data-i18n="nav.source">源码库</a>
         </nav>
@@ -366,7 +369,7 @@
 
     <main id="top">
       <div class="wrap hero">
-        <p class="kicker" data-i18n="hero.kicker">MACOS FLAGSHIP · DESKTOP 3.14.46</p>
+        <p class="kicker" data-i18n="hero.kicker">ZENCODE · 桌面版 3.14.48</p>
         <h1 data-i18n="hero.title">把任务说清楚，
 把成果做出来。</h1>
         <p class="lede hero-statement" data-i18n="hero.statement">ZenCode 将编程、研究、分析与创作放进同一个 AI 工作台。选好工作目录，跟随引导明确目标，再让合适的模型和工具推进任务。</p>
@@ -374,16 +377,16 @@
           <h2 data-i18n="hero.foundationTitle">流程有引导，模型可选择，过程能接手。</h2>
           <p data-i18n="hero.foundationText">从普通对话开始，也可进入 WorkCoder、专业工作或创作。执行中继续对话补充要求；文件、修改和结果留在对应工作区，方便查看与验收。</p>
         </div>
-        <p class="lede" data-i18n="hero.lede">3.14.46：电脑控制升级为 Cua Driver，在微信里发送 /computer，让桌面 AI 操作应用、接受中途引导，并把实际文件带回手机。</p>
+        <p class="lede" data-i18n="hero.lede">3.14.48 新增语音听写。用 Astra 6.3 分析录音和视频，在同一轮对话里调用 MCP 工具，还能随时查看发送进度。</p>
         <div class="actions">
-          <a class="primary" href="https://github.com/bennix/ZCode/releases/download/v3.14.46/ZenCode-3.14.46-mac-arm64.dmg" data-i18n="hero.download">下载 macOS 版 (Apple Silicon DMG)</a>
+          <a class="primary" href="https://github.com/bennix/ZCode/releases/download/v3.14.48/ZenCode-3.14.48-mac-arm64.dmg" data-i18n="hero.download">下载 macOS 版 (Apple Silicon DMG)</a>
           <a href="#download" data-i18n="hero.otherPlatforms">Windows / Linux 下载</a>
           <a href="#features" data-i18n="hero.features">查看功能</a>
         </div>
         <p class="hero-platform-note" data-i18n="hero.platformNote">macOS Apple Silicon 已通过 Apple 公证。Windows 与 Linux 提供 x64 / ARM64 安装包；Linux 可选 DEB 或 RPM。</p>
         <div class="facts">
           <div><strong data-i18n="hero.fact1.title">按任务进入</strong><span data-i18n="hero.fact1.text">对话 · 编程 · 专业工作 · 创作</span></div>
-          <div><strong data-i18n="hero.fact2.title">按需组合</strong><span data-i18n="hero.fact2.text">专业技能 · 自选模型 · 工具</span></div>
+          <div><strong data-i18n="hero.fact2.title">按需组合</strong><span data-i18n="hero.fact2.text">语音与视频 · 模型分工 · MCP 工具</span></div>
           <div><strong data-i18n="hero.fact3.title">按结果验收</strong><span data-i18n="hero.fact3.text">文件与修改 · 运行证据 · 用量观察</span></div>
         </div>
 
@@ -399,7 +402,7 @@
               <article><span class="feature-number">01</span><h3 data-i18n="pillar.guide.title">从目标开始的引导</h3><p data-i18n="pillar.guide.text">普通对话、WorkCoder、专业工作与创作各有入口。按步骤填写目标、选择目录和材料，确认后开始；执行中可以继续对话调整方向。</p><p class="feature-detail" data-i18n="pillar.guide.detail">专业工作先生成可编辑草稿，由你确认发送；引导填写本身不调用模型。</p></article>
               <article><span class="feature-number">02</span><h3 data-i18n="pillar.professional.title">把专业方法带进任务</h3><p data-i18n="pillar.professional.text">内置销售、营销、客户支持、产品管理、效率管理、数据分析、财务、法律、生物研究、企业搜索和插件定制 11 个领域。选择当前需要的技能与命令。</p><p class="feature-detail" data-i18n="pillar.professional.detail">专业插件按需启用。材料可以来自本地文件或已授权连接器；选择领域不会自动连接外部账号。</p></article>
               <article><span class="feature-number">03</span><h3 data-i18n="pillar.models.title">模型各有分工，也由你指定</h3><p data-i18n="pillar.models.text">WorkCoder 将执行、只读研究和顾问审查分开。主模型推进任务，研究模型查资料，顾问在计划确定前、重复错误和完成前介入。</p><p class="feature-detail" data-i18n="pillar.models.detail">依据 ZenMux 公开价格提供轻量、均衡、深度成本档建议，可手动覆盖。不绑定 Claude 型号；成本档不等于能力排名。</p></article>
-              <article><span class="feature-number">04</span><h3 data-i18n="pillar.tools.title">在工作区里完成实际工作</h3><p data-i18n="pillar.tools.text">源码 IDE 提供文件、搜索、Git 和终端；创作覆盖图像、视频、幻灯片与协同设计。设计先明确用途、内容和视觉规则，再预览与局部修改。</p><p class="feature-detail" data-i18n="pillar.tools.detail">浏览器分析可选启用 Chrome DevTools，调用性能、网络、内存等诊断工具；电脑控制也由你按需开启并授权。</p></article>
+              <article><span class="feature-number">04</span><h3 data-i18n="pillar.tools.title">在工作区里完成实际工作</h3><p data-i18n="pillar.tools.text">源码 IDE 提供文件、搜索、Git 和终端；创作覆盖图像、视频、幻灯片与协同设计。设计先明确用途、内容和视觉规则，再预览与局部修改。</p><p class="feature-detail" data-i18n="pillar.tools.detail">从对话中选择 MCP 工具，发送前可编辑调用要求。也可按需启用 Chrome DevTools 分析性能、网络与内存，或授权 AI 操作电脑。</p></article>
               <article><span class="feature-number">05</span><h3 data-i18n="pillar.economy.title">管理开销，让过程可观察</h3><p data-i18n="pillar.economy.text">结合 TokenEconomizer 的本地经验复用、工具按需发现与重复失败提醒，配合有限重试、历史维护和工具输出精简，减少重复工作。</p><p class="feature-detail" data-i18n="pillar.economy.detail">研究探针默认关闭，可开启查看图表并导出 JSON / CSV。实际用量随模型和任务变化，不承诺固定节省比例。</p></article>
               <article><span class="feature-number">06</span><h3 data-i18n="pillar.continue.title">离开桌面，也能续接任务</h3><p data-i18n="pillar.continue.text">微信配对后，在专属目录中通过 /goal 引导长程任务，或用 /computer 请求桌面 AI 操作电脑。查看进度、中途引导、停止任务并收取实际文件。</p><p class="feature-detail" data-i18n="pillar.continue.detail">支持 SSH / WSL 远程工作区与定时任务。桌面需运行；设置中的“保持电脑运行”可阻止自动休眠，但不阻止合盖或手动睡眠。</p></article>
             </div>
@@ -424,21 +427,27 @@
         <div class="wrap chapter">
           <p class="index" data-i18n="release.index">本次更新</p>
           <div>
-            <h2 data-i18n="release.title">3.14.46，微信里的 AI，也能操作电脑。</h2>
-            <p class="prose" data-i18n="release.lede">2026-12-03 发布。电脑控制统一迁移至 Cua Driver 0.71.1，微信接入同一主 Agent 和任务通信通道。无需另外配置控制模型。</p>
+            <h2 data-i18n="release.title">3.14.48，用语音写草稿，让 AI 看懂演示。</h2>
+            <p class="prose" data-i18n="release.lede">2026 年 12 月 15 日发布。试试附上一段产品演示视频，再说出你的要求。核对草稿后，选一个已连接的 MCP 工具，让 AI 对照项目资料整理改进清单。</p>
+            <figure class="voice-preview">
+              <button class="showcase-image-button" type="button" data-viewer-caption="release.voiceCaption">
+                <img width="1346" height="396" loading="lazy" data-i18n-alt="release.voiceAlt" src="media/dictation-zh-3.14.48.png" alt="ZenCode 录音界面，计时旁提供停止并转写和取消按钮，输入框右下角有红色停止方块。"/>
+              </button>
+              <figcaption data-i18n="release.voiceCaption">点击“停止并转写”或红色方块，文字会追加到草稿。点击“取消”则丢弃本段录音。</figcaption>
+            </figure>
             <div class="release-grid">
-              <article class="release-card"><h3 data-i18n="release.newWork.title">统一电脑控制引擎</h3><p data-i18n="release.newWork.text">macOS、Windows、Linux 统一采用 Cua Driver；按窗口观察、使用控件标识操作。修复 Linux 原生 Wayland 后端选择，保留原有电脑控制入口与系统授权。</p></article>
-              <article class="release-card"><h3 data-i18n="release.newEngineering.title">在微信发起电脑任务</h3><p data-i18n="release.newEngineering.text">发送 /computer on 开启当前本地工作区，再发 /computer 打开计算器并计算 12×8。开关与桌面共享；/电脑 为中文别名。</p></article>
-              <article class="release-card"><h3 data-i18n="release.newBrowser.title">过程可查，也能中途引导</h3><p data-i18n="release.newBrowser.text">/status 查询进度，/guide 补充要求，/computer stop 停止当前任务。继续沿用原有批准询问与显式任务 Yolo，不自动提升权限。</p></article>
-              <article class="release-card"><h3 data-i18n="release.newEconomy.title">少读重复内容，失败不盲重试</h3><p data-i18n="release.newEconomy.text">按需读取工具定义、局部界面与变化内容；支持批量已知操作。遇到中断或结果不明，先观察再决定，不自动重放点击。实际 Token 节省尚未测量。</p></article>
-              <article class="release-card"><h3 data-i18n="release.followup.title">真实截图与实际文件</h3><p data-i18n="release.followup.text">可要求桌面 AI 保存截图并通过既有微信文件通道回传。截图使用真实界面字节，不调用生图模型冒充；文件须通过原有交付检查。</p></article>
-              <article class="release-card"><h3 data-i18n="release.cleanup.title">明确控制哪台电脑</h3><p data-i18n="release.cleanup.text">控制运行 ZenCode 的本机桌面，电脑须在线并具备系统权限。SSH/Docker 项目需先 /wechat 回到本地目录；运行中先停止，再切换电脑控制开关。</p></article>
-              <article class="release-card"><h3 data-i18n="release.appContext.title">先选应用，再交代任务</h3><p data-i18n="release.appContext.text">通过输入区“添加上下文 → 附加应用”，搜索本机运行的应用。应用上下文随任务保留，操作前重新观察实时界面；支持去重、草稿恢复与中英文。</p></article>
-              <article class="release-card"><h3 data-i18n="release.ownUpdates.title">ZenCode 自己管理更新</h3><p data-i18n="release.ownUpdates.text">从 ZenCode 的 GitHub Releases 检查更新，上游客户端的最低版本不再阻止启动。保留摘要、签名验证与安装确认，Linux DEB/RPM 继续通过安装来源更新。</p></article>
-              <article class="release-card"><h3 data-i18n="release.desktopChecks.title">桌面检查覆盖更完整</h3><p data-i18n="release.desktopChecks.text">Desktop 主进程、预加载与界面类型检查纳入常规检查；修复窗口关闭与换绑竞态、PDF 字节导出、网络请求适配和更新清单类型问题。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vvoice.title">先听写，检查后再发送</h3><p data-i18n="release.vvoice.text">配置可用的 ZenMux 密钥后，点击麦克风开始录音，每次最多 60 秒。停止后，录音通过 ZenMux 交给 Qwen ASR 转写。原草稿会保留，文字不会自动发出。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vmedia.title">让 Astra 看画面、听声音</h3><p data-i18n="release.vmedia.text">选择 ZenMux 的 GPT-6.3 Astra，添加音频或视频。ZenCode 在本地从视频中提取最多 9 帧带时间戳的画面和可解码音轨。每份媒体限 64 MiB、3 分钟。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vmcp.title">从对话里调用 MCP 工具</h3><p data-i18n="release.vmcp.text">在普通对话里打开 MCP，选择当前工作区已启用的工具。调用要求会填入草稿，方便补充参数。发送后，AI 按现有权限请求调用，结果会回到同一轮对话。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vprogress.title">看清文件传到了哪一步</h3><p data-i18n="release.vprogress.text">本地媒体处理、附件上传和较大的 AI 请求分别显示百分比。发送进度包含提示词。到达 100% 表示本机已写出请求，接下来等待模型回复。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vcomposer.title">录音和输入都有状态提示</h3><p data-i18n="release.vcomposer.text">输入框边缘增加流光，录音时显示波形、计时和停止按钮。开启系统的减少动态效果后，流光会静止。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vcompact.title">小窗口也能找到发送键</h3><p data-i18n="release.vcompact.text">窗口变窄时，电脑和浏览器开关会收成图标，为麦克风和发送按钮腾出空间。浅色和深色界面都能看清红色停止方块。</p></article>
             </div>
             <details class="release-history"><summary data-i18n="release.history">查看此前版本更新</summary>
-            <div class="release-grid"><article class="release-card"><time datetime="2026-11-18">3.14.43 · 2026-11-18</time><h3 data-i18n="release.43.title">微信长程任务与文件交付</h3><p data-i18n="release.43.text">专属工作区、默认模型与思考强度、权限确认和任务 Yolo，修复续问及 PDF 回传。</p></article>
+            <div class="release-grid">
+              <article class="release-card"><time datetime="2026-12-12">3.14.47 · 2026-12-12</time><h3 data-i18n="release.v47.title">Astra 连接与长对话</h3><p data-i18n="release.v47.text">修正默认推理强度导致的连接测试错误。多图分析遇到截断时拆分续跑，压缩上下文时缩短摘要输出。</p></article>
+              <article class="release-card"><time datetime="2026-12-03">3.14.46 · 2026-12-03</time><h3 data-i18n="release.v46.title">从微信引导电脑任务</h3><p data-i18n="release.v46.text">电脑控制改用 Cua Driver。配对后用 /computer 发起本机任务，用 /status 查进度，用 /guide 补充要求，还能取回文件。</p></article>
+              <article class="release-card"><time datetime="2026-11-18">3.14.43 · 2026-11-18</time><h3 data-i18n="release.43.title">微信长程任务与文件交付</h3><p data-i18n="release.43.text">专属工作区、默认模型与思考强度、权限确认和任务 Yolo，修复续问及 PDF 回传。</p></article>
               <article class="release-card"><time datetime="2026-11-17">3.14.42 · 2026-11-17</time><h3 data-i18n="release.42.title">工作区视觉整理</h3><p data-i18n="release.42.text">优化侧栏层次、任务选中态、入口排列、消息圆角与输入区留白，并检查深浅主题与窄屏布局。</p></article>
               <article class="release-card"><time datetime="2026-11-16">3.14.41 · 2026-11-16</time><h3 data-i18n="release.41.title">专业工作与工程流程</h3><p data-i18n="release.41.text">按需加载专业技能，按六阶段推进工程工作；结合 ZenMux 成本档与可选 Chrome DevTools。</p></article>
               <article class="release-card"><time datetime="2026-11-13">3.14.40 · 2026-11-13</time><h3 data-i18n="release.40.title">降低模型请求开销</h3><p data-i18n="release.40.text">有限重试、提前清理旧工具输出、精简工具说明，标题优先使用已配置的检索模型。实际用量因任务而异。</p></article>
@@ -553,39 +562,40 @@
           <p class="index" data-i18n="download.index">下载</p>
           <h2 data-i18n="download.title">选择你的平台</h2>
           <p class="prose"><span data-i18n="download.lede">所有安装包与更新清单均来自 ZenCode 的 GitHub 正式发行版：</span>
-            <a href="https://github.com/bennix/ZCode/releases/tag/v3.14.46" data-i18n="download.releaseLink">ZenCode 3.14.46 Release</a>。
+            <a href="https://github.com/bennix/ZCode/releases/tag/v3.14.48" data-i18n="download.releaseLink">ZenCode 3.14.48 Release</a>。
           </p>
-          <p class="note" data-i18n="download.refreshNote">3.14.46：Cua Driver 电脑控制与微信远程任务入口。Mac 提供公证 DMG；Windows、Linux DEB/RPM 提供双架构安装包。</p>
+          <p class="note" data-i18n="download.refreshNote">3.14.48 提供经 Apple 公证的 Mac 安装包，以及 Windows、Linux DEB 和 RPM 的 x64 与 ARM64 版本。</p>
+          <p><a href="https://github.com/bennix/ZCode/releases/download/v3.14.48/ZenCode-3.14.48-SHA256SUMS.txt" data-i18n="download.checksums">下载 SHA-256 校验清单</a></p>
           <div class="download-grid">
             <div class="download-card featured" id="mac-download">
               <span class="download-badge" data-i18n="download.mac.badge">主力推荐 · 原生 Computer Use 最佳支持</span>
               <strong data-i18n="download.mac.title">macOS · Apple Silicon</strong>
               <small data-i18n="download.mac.note">ARM64 · Apple 已公证并装订，支持原生桌面控制与微信任务续接</small>
               <small data-i18n="download.intel.note">暂无 Intel Mac 安装包；目前仅提供 Apple Silicon 版。</small>
-              <div class="package-links"><a href="https://github.com/bennix/ZCode/releases/download/v3.14.46/ZenCode-3.14.46-mac-arm64.dmg" data-i18n="download.dmg">下载 macOS DMG (3.14.46)</a></div>
+              <div class="package-links"><a href="https://github.com/bennix/ZCode/releases/download/v3.14.48/ZenCode-3.14.48-mac-arm64.dmg" data-i18n="download.dmg">下载 macOS DMG (3.14.48)</a></div>
             </div>
             <div class="download-card" id="win-download">
               <strong data-i18n="download.win.title">Windows</strong>
               <small data-i18n="download.win.note">x64 与 ARM64 安装程序</small>
               <div class="package-links">
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.46/ZenCode-3.14.46-win-x64.exe">x64</a>
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.46/ZenCode-3.14.46-win-arm64.exe">ARM64</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.48/ZenCode-3.14.48-win-x64.exe">x64</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.48/ZenCode-3.14.48-win-arm64.exe">ARM64</a>
               </div>
             </div>
             <div class="download-card" id="linux-x64-download">
               <strong data-i18n="download.linuxX64.title">Linux · x64</strong>
               <small data-i18n="download.linuxX64.note">DEB 与 RPM</small>
               <div class="package-links">
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.46/ZenCode-3.14.46-linux-amd64.deb">DEB</a>
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.46/ZenCode-3.14.46-linux-x86_64.rpm">RPM</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.48/ZenCode-3.14.48-linux-amd64.deb">DEB</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.48/ZenCode-3.14.48-linux-x86_64.rpm">RPM</a>
               </div>
             </div>
             <div class="download-card" id="linux-arm-download">
               <strong data-i18n="download.linuxArm.title">Linux · ARM64</strong>
               <small data-i18n="download.linuxArm.note">DEB 与 RPM</small>
               <div class="package-links">
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.46/ZenCode-3.14.46-linux-arm64.deb">DEB</a>
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.46/ZenCode-3.14.46-linux-aarch64.rpm">RPM</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.48/ZenCode-3.14.48-linux-arm64.deb">DEB</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.48/ZenCode-3.14.48-linux-aarch64.rpm">RPM</a>
               </div>
             </div>
           </div>
@@ -638,10 +648,6 @@
             "release.43.title": "微信长程任务与文件交付",
             "release.43.text": "专属工作区、默认模型与思考强度、权限确认和任务 Yolo，修复续问及 PDF 回传。",
 
-            "release.followup.title": "真实截图与实际文件",
-            "release.followup.text": "可要求桌面 AI 保存截图并通过既有微信文件通道回传。截图使用真实界面字节，不调用生图模型冒充；文件须通过原有交付检查。",
-            "release.cleanup.title": "明确控制哪台电脑",
-            "release.cleanup.text": "控制运行 ZenCode 的本机桌面，电脑须在线并具备系统权限。SSH/Docker 项目需先 /wechat 回到本地目录；运行中先停止，再切换电脑控制开关。",
             "release.42.title": "工作区视觉整理",
             "release.42.text": "优化侧栏层次、任务选中态、入口排列、消息圆角与输入区留白，并检查深浅主题与窄屏布局。",
             "catalog.title": "功能一览",
@@ -666,15 +672,15 @@
             "language.aria": "切换为 English",
             "nav.aria": "主导航",
             "nav.features": "产品特点",
-            "nav.release": "3.14.46 更新",
+            "nav.release": "3.14.48 更新",
             "nav.download": "下载",
             "nav.source": "源码库",
-            "hero.kicker": "MACOS FLAGSHIP · DESKTOP 3.14.46",
+            "hero.kicker": "ZENCODE · 桌面版 3.14.48",
             "hero.title": "把任务说清楚，\n把成果做出来。",
             "hero.statement": "ZenCode 将编程、研究、分析与创作放进同一个 AI 工作台。选好工作目录，跟随引导明确目标，再让合适的模型和工具推进任务。",
             "hero.foundationTitle": "流程有引导，模型可选择，过程能接手。",
             "hero.foundationText": "从普通对话开始，也可进入 WorkCoder、专业工作或创作。执行中继续对话补充要求；文件、修改和结果留在对应工作区，方便查看与验收。",
-            "hero.lede": "3.14.46：电脑控制升级为 Cua Driver，在微信里发送 /computer，让桌面 AI 操作应用、接受中途引导，并把实际文件带回手机。",
+            "hero.lede": "3.14.48 新增语音听写。用 Astra 6.3 分析录音和视频，在同一轮对话里调用 MCP 工具，还能随时查看发送进度。",
             "hero.download": "下载 macOS 版 (Apple Silicon DMG)",
             "hero.otherPlatforms": "Windows / Linux 下载",
             "hero.platformNote": "macOS Apple Silicon 已通过 Apple 公证。Windows 与 Linux 提供 x64 / ARM64 安装包；Linux 可选 DEB 或 RPM。",
@@ -682,7 +688,7 @@
             "hero.fact1.title": "按任务进入",
             "hero.fact1.text": "对话 · 编程 · 专业工作 · 创作",
             "hero.fact2.title": "按需组合",
-            "hero.fact2.text": "专业技能 · 自选模型 · 工具",
+            "hero.fact2.text": "语音与视频 · 模型分工 · MCP 工具",
             "hero.fact3.title": "按结果验收",
             "hero.fact3.text": "文件与修改 · 运行证据 · 用量观察",
             "hero.imageAlt": "ZenCode 自动化工作流、定时任务模板与保持电脑唤醒设置",
@@ -725,8 +731,8 @@
             "download.index": "下载",
             "download.title": "选择你的平台",
             "download.lede": "所有安装包与更新清单均来自 ZenCode 的 GitHub 正式发行版：",
-            "download.releaseLink": "ZenCode 3.14.46 Release",
-            "download.refreshNote": "3.14.46：Cua Driver 电脑控制与微信远程任务入口。Mac 提供公证 DMG；Windows、Linux DEB/RPM 提供双架构安装包。",
+            "download.releaseLink": "ZenCode 3.14.48 Release",
+            "download.refreshNote": "3.14.48 提供经 Apple 公证的 Mac 安装包，以及 Windows、Linux DEB 和 RPM 的 x64 与 ARM64 版本。",
             "download.mac.badge": "主力推荐 · 原生 Computer Use 最佳支持",
             "download.mac.title": "macOS · Apple Silicon",
             "download.mac.note": "ARM64 · Apple 已公证并装订，支持原生桌面控制与微信任务续接",
@@ -736,7 +742,7 @@
             "download.linuxX64.note": "DEB 与 RPM",
             "download.linuxArm.title": "Linux · ARM64",
             "download.linuxArm.note": "DEB 与 RPM",
-            "download.dmg": "下载 macOS DMG (3.14.46)",
+            "download.dmg": "下载 macOS DMG (3.14.48)",
             "download.note": "推荐使用 macOS (Apple Silicon) 以获得最完整的原生 Computer Use 体验；Windows 和 Linux 的原生 Computer Use 可用性取决于图形会话与系统权限。",
             "faq.index": "常见问题",
             "faq.title": "常见问题",
@@ -756,7 +762,7 @@
             "faq.source.a": "源码与发行版维护在 bennix/ZCode，产品基于开源 ZCode 开发。",
             "hero.videoNote": "这是代码制作的功能示意，不是实时录屏。画面上的字只来自已写明的产品行为：从微信继续桌面上的同一任务，并在同一任务和会话里查看进度、续接工作并收取文件。这段片子不演示原生 Computer Use，也不演示模型调度。",
             "release.index": "本次更新",
-            "release.title": "3.14.46，微信里的 AI，也能操作电脑。",
+            "release.title": "3.14.48，用语音写草稿，让 AI 看懂演示。",
             "release.41.title": "专业工作与工程流程",
             "release.41.text": "按需加载专业技能，引导需求、规划、实现、测试、审查和发布。按 ZenMux 模型成本档位选择模型，可选启用 Chrome DevTools。实际 Token 用量随任务而异。",
             "release.40.title": "降低模型请求开销",
@@ -767,7 +773,7 @@
             "release.38.text": "工作区按描述任务、确认协作、执行验收展开；创作按想法、素材、确认生成、结果修改推进。设计先定用途、内容结构与视觉规则，返回保留草稿，人偶按需打开。",
             "release.37.title": "内置 TokenEconomizer",
             "release.37.text": "通过跨会话环境观察、未用 MCP 工具重复描述去重和重复失败提醒，减少无效工作。默认启用，不额外调用模型或禁用工具；实际 Token 节省尚未测量。",
-            "release.lede": "2026-12-03 发布。电脑控制统一迁移至 Cua Driver 0.71.1，微信接入同一主 Agent 和任务通信通道。无需另外配置控制模型。",
+            "release.lede": "2026 年 12 月 15 日发布。试试附上一段产品演示视频，再说出你的要求。核对草稿后，选一个已连接的 MCP 工具，让 AI 对照项目资料整理改进清单。",
             "release.26.title": "IDE 与任务引导",
             "release.26.text": "更新 IDE 主题和全屏布局，并改进任务创建与多 Agent 引导。",
             "release.29.title": "原生 Computer Use",
@@ -858,7 +864,7 @@
             "pillar.models.detail": "依据 ZenMux 公开价格提供轻量、均衡、深度成本档建议，可手动覆盖。不绑定 Claude 型号；成本档不等于能力排名。",
             "pillar.tools.title": "在工作区里完成实际工作",
             "pillar.tools.text": "源码 IDE 提供文件、搜索、Git 和终端；创作覆盖图像、视频、幻灯片与协同设计。设计先明确用途、内容和视觉规则，再预览与局部修改。",
-            "pillar.tools.detail": "浏览器分析可选启用 Chrome DevTools，调用性能、网络、内存等诊断工具；电脑控制也由你按需开启并授权。",
+            "pillar.tools.detail": "从对话中选择 MCP 工具，发送前可编辑调用要求。也可按需启用 Chrome DevTools 分析性能、网络与内存，或授权 AI 操作电脑。",
             "pillar.economy.title": "管理开销，让过程可观察",
             "pillar.economy.text": "结合 TokenEconomizer 的本地经验复用、工具按需发现与重复失败提醒，配合有限重试、历史维护和工具输出精简，减少重复工作。",
             "pillar.economy.detail": "研究探针默认关闭，可开启查看图表并导出 JSON / CSV。实际用量随模型和任务变化，不承诺固定节省比例。",
@@ -873,30 +879,31 @@
             "workflow.test": "运行测试",
             "workflow.review": "审查改动",
             "workflow.ship": "检查与发布",
-            "release.newWork.title": "统一电脑控制引擎",
-            "release.newWork.text": "macOS、Windows、Linux 统一采用 Cua Driver；按窗口观察、使用控件标识操作。修复 Linux 原生 Wayland 后端选择，保留原有电脑控制入口与系统授权。",
-            "release.newEngineering.title": "在微信发起电脑任务",
-            "release.newEngineering.text": "发送 /computer on 开启当前本地工作区，再发 /computer 打开计算器并计算 12×8。开关与桌面共享；/电脑 为中文别名。",
-            "release.newBrowser.title": "过程可查，也能中途引导",
-            "release.newBrowser.text": "/status 查询进度，/guide 补充要求，/computer stop 停止当前任务。继续沿用原有批准询问与显式任务 Yolo，不自动提升权限。",
-            "release.newEconomy.title": "少读重复内容，失败不盲重试",
-            "release.newEconomy.text": "按需读取工具定义、局部界面与变化内容；支持批量已知操作。遇到中断或结果不明，先观察再决定，不自动重放点击。实际 Token 节省尚未测量。",
-            "release.appContext.title": "先选应用，再交代任务",
-            "release.appContext.text": "通过输入区“添加上下文 → 附加应用”，搜索本机运行的应用。应用上下文随任务保留，操作前重新观察实时界面；支持去重、草稿恢复与中英文。",
-            "release.ownUpdates.title": "ZenCode 自己管理更新",
-            "release.ownUpdates.text": "从 ZenCode 的 GitHub Releases 检查更新，上游客户端的最低版本不再阻止启动。保留摘要、签名验证与安装确认，Linux DEB/RPM 继续通过安装来源更新。",
-            "release.desktopChecks.title": "桌面检查覆盖更完整",
-            "release.desktopChecks.text": "Desktop 主进程、预加载与界面类型检查纳入常规检查；修复窗口关闭与换绑竞态、PDF 字节导出、网络请求适配和更新清单类型问题。",
+            "release.voiceAlt": "ZenCode 录音界面，计时旁提供停止并转写和取消按钮，输入框右下角有红色停止方块。",
+            "release.voiceCaption": "点击“停止并转写”或红色方块，文字会追加到草稿。点击“取消”则丢弃本段录音。",
+            "download.checksums": "下载 SHA-256 校验清单",
+            "release.vvoice.title": "先听写，检查后再发送",
+            "release.vvoice.text": "配置可用的 ZenMux 密钥后，点击麦克风开始录音，每次最多 60 秒。停止后，录音通过 ZenMux 交给 Qwen ASR 转写。原草稿会保留，文字不会自动发出。",
+            "release.vmedia.title": "让 Astra 看画面、听声音",
+            "release.vmedia.text": "选择 ZenMux 的 GPT-6.3 Astra，添加音频或视频。ZenCode 在本地从视频中提取最多 9 帧带时间戳的画面和可解码音轨。每份媒体限 64 MiB、3 分钟。",
+            "release.vmcp.title": "从对话里调用 MCP 工具",
+            "release.vmcp.text": "在普通对话里打开 MCP，选择当前工作区已启用的工具。调用要求会填入草稿，方便补充参数。发送后，AI 按现有权限请求调用，结果会回到同一轮对话。",
+            "release.vprogress.title": "看清文件传到了哪一步",
+            "release.vprogress.text": "本地媒体处理、附件上传和较大的 AI 请求分别显示百分比。发送进度包含提示词。到达 100% 表示本机已写出请求，接下来等待模型回复。",
+            "release.vcomposer.title": "录音和输入都有状态提示",
+            "release.vcomposer.text": "输入框边缘增加流光，录音时显示波形、计时和停止按钮。开启系统的减少动态效果后，流光会静止。",
+            "release.vcompact.title": "小窗口也能找到发送键",
+            "release.vcompact.text": "窗口变窄时，电脑和浏览器开关会收成图标，为麦克风和发送按钮腾出空间。浅色和深色界面都能看清红色停止方块。",
+            "release.v47.title": "Astra 连接与长对话",
+            "release.v47.text": "修正默认推理强度导致的连接测试错误。多图分析遇到截断时拆分续跑，压缩上下文时缩短摘要输出。",
+            "release.v46.title": "从微信引导电脑任务",
+            "release.v46.text": "电脑控制改用 Cua Driver。配对后用 /computer 发起本机任务，用 /status 查进度，用 /guide 补充要求，还能取回文件。",
             "release.history": "查看此前版本更新"
           },
           "en": {
             "release.43.title": "Weixin goals and file delivery",
             "release.43.text": "Dedicated workspaces, default models and reasoning, permissions and task-scoped Yolo, with follow-up and PDF delivery fixes.",
 
-            "release.followup.title": "Real screenshots and actual files",
-            "release.followup.text": "Ask the desktop AI to save screenshots and return them through the existing Weixin file channel. Screenshots use actual captured bytes, not generated images, and retain delivery checks.",
-            "release.cleanup.title": "Know which computer is controlled",
-            "release.cleanup.text": "Control the local desktop running ZenCode, which must stay online with OS permissions. Switch from SSH/Docker to /wechat first, and stop a running task before changing the control switch.",
             "release.42.title": "A clearer workspace",
             "release.42.text": "Refined sidebar surfaces, task selection, entry controls, message corners and composer spacing, with checks across themes and narrow layouts.",
             "catalog.title": "Features at a glance",
@@ -924,12 +931,12 @@
             "nav.release": "What's new",
             "nav.download": "Download",
             "nav.source": "Source",
-            "hero.kicker": "MACOS FLAGSHIP · DESKTOP 3.14.46",
+            "hero.kicker": "ZENCODE · DESKTOP 3.14.48",
             "hero.title": "Define the task.\nDeliver the work.",
             "hero.statement": "ZenCode brings coding, research, analysis and creation into one AI workspace. Choose a working directory, define your goal with guided steps, then put the right models and tools to work.",
             "hero.foundationTitle": "Guided workflows. Your choice of models. Room to steer.",
             "hero.foundationText": "Start a conversation or open WorkCoder, Professional work or Creation. Add instructions as the task runs, then review files, changes and results in the relevant workspace.",
-            "hero.lede": "3.14.46: computer control now uses Cua Driver. Send /computer in Weixin to ask your desktop AI to operate apps, receive guidance and return actual files.",
+            "hero.lede": "In 3.14.48 you can dictate a draft, analyze audio and video with Astra 6.3, and use MCP tools in the same conversation. Track progress as your request uploads.",
             "hero.download": "Download for macOS (Apple Silicon DMG)",
             "hero.otherPlatforms": "Windows / Linux builds",
             "hero.platformNote": "Notarized for macOS Apple Silicon. Windows and Linux installers are available for x64 and ARM64, with DEB and RPM options for Linux.",
@@ -937,7 +944,7 @@
             "hero.fact1.title": "Choose a starting point",
             "hero.fact1.text": "Chat · Coding · Professional work · Creation",
             "hero.fact2.title": "Combine what you need",
-            "hero.fact2.text": "Professional skills · Models · Tools",
+            "hero.fact2.text": "Voice and video · Model roles · MCP tools",
             "hero.fact3.title": "Review the outcome",
             "hero.fact3.text": "Files and changes · Evidence · Usage",
             "hero.imageAlt": "ZenCode automation workflows, scheduled task templates, and keep-awake setting",
@@ -980,8 +987,8 @@
             "download.index": "DOWNLOAD",
             "download.title": "Choose your platform",
             "download.lede": "Installers and update manifests are published in the official ZenCode GitHub release:",
-            "download.releaseLink": "ZenCode 3.14.46 release",
-            "download.refreshNote": "3.14.46 brings Cua Driver and Weixin computer tasks. Notarized Mac DMG plus Windows and Linux DEB/RPM installers for both architectures.",
+            "download.releaseLink": "ZenCode 3.14.48 release",
+            "download.refreshNote": "3.14.48 includes a notarized Apple Silicon DMG and x64 and ARM64 installers for Windows, Linux DEB and Linux RPM.",
             "download.mac.badge": "Flagship · Best for Native Computer Use",
             "download.mac.title": "macOS · Apple Silicon",
             "download.mac.note": "ARM64 · Notarized and stapled, with native desktop control and WeChat task continuity",
@@ -991,7 +998,7 @@
             "download.linuxX64.note": "DEB and RPM",
             "download.linuxArm.title": "Linux · ARM64",
             "download.linuxArm.note": "DEB and RPM",
-            "download.dmg": "Download macOS DMG (3.14.46)",
+            "download.dmg": "Download macOS DMG (3.14.48)",
             "download.note": "macOS (Apple Silicon) is the primary recommended platform for full native Computer Use; Windows and Linux availability depends on the graphical session and system permissions.",
             "faq.index": "FAQ",
             "faq.title": "Frequently asked questions",
@@ -1011,7 +1018,7 @@
             "faq.source.a": "Source and releases are maintained in bennix/ZCode, based on the open-source ZCode project.",
             "hero.videoNote": "This is a code-built illustration, not a screen recording. On-screen words quote documented behavior: continue the same desktop task from WeChat, then in that same task and session see progress, continue the work, and receive a file. This cut does not demonstrate native Computer Use or model dispatch.",
             "release.index": "This release",
-            "release.title": "3.14.46: ask your desktop AI to act from Weixin.",
+            "release.title": "3.14.48 · Dictate a draft and share a demo",
             "release.41.title": "Professional and engineering workflows",
             "release.41.text": "Load relevant skills on demand and follow requirements, planning, implementation, testing, review and release guidance. Choose models by ZenMux cost tier and optionally enable Chrome DevTools. Token usage varies by task.",
             "release.40.title": "Lower model request overhead",
@@ -1022,7 +1029,7 @@
             "release.38.text": "Describe the task, review the team, then run and review. Creation moves from idea and materials to generation and refinement. Define the purpose, content and visual rules before designing. Going back preserves drafts, and pose editing opens on demand.",
             "release.37.title": "Built-in TokenEconomizer",
             "release.37.text": "Local cross-session environment observations, duplicate-description reduction for unused MCP tools, and bounded failure-loop reminders. Enabled by default, without extra model calls or disabled tools. Actual token savings have not been measured.",
-            "release.lede": "Released December 3, 2026. Computer control moves to Cua Driver 0.71.1. Weixin uses the same main agent and task channel, without a separate control model.",
+            "release.lede": "Released December 15, 2026. Attach a product demo and dictate what you want to change. Check the draft, then select a connected MCP tool to compare the demo with project notes and list improvements.",
             "release.26.title": "IDE and task guidance",
             "release.26.text": "Updated IDE themes and full-screen layout, with improved task creation and multi-agent onboarding.",
             "release.29.title": "Native Computer Use",
@@ -1113,7 +1120,7 @@
             "pillar.models.detail": "Light, balanced and deep cost tiers use public ZenMux pricing and can be overridden. There is no fixed Claude requirement; a cost tier is not a capability ranking.",
             "pillar.tools.title": "Tools that produce work in your workspace",
             "pillar.tools.text": "The source IDE provides files, search, Git and a terminal. Creation covers images, video, slides and collaborative design, starting with purpose, content and visual rules before preview and refinement.",
-            "pillar.tools.detail": "Optionally enable Chrome DevTools for performance, network and memory diagnostics. Computer control is also enabled and authorized separately.",
+            "pillar.tools.detail": "Choose an MCP tool in chat and edit the request before sending. Enable Chrome DevTools for performance, network and memory analysis, or grant access to desktop controls.",
             "pillar.economy.title": "Manage overhead. Observe the process.",
             "pillar.economy.text": "TokenEconomizer combines local experience reuse, tool discovery and repeated-failure reminders with bounded retries, history maintenance and concise tool output to reduce repeated work.",
             "pillar.economy.detail": "Research probes are off by default. Enable charts and JSON / CSV export when needed. Usage varies by model and task; no fixed saving is promised.",
@@ -1128,20 +1135,25 @@
             "workflow.test": "Run tests",
             "workflow.review": "Review changes",
             "workflow.ship": "Check and ship",
-            "release.newWork.title": "One computer-control engine",
-            "release.newWork.text": "macOS, Windows and Linux use Cua Driver for window observations and element-based actions. Native Wayland backend selection is fixed; existing control entries and OS permissions remain.",
-            "release.newEngineering.title": "Start computer tasks in Weixin",
-            "release.newEngineering.text": "Send /computer on for the current local workspace, then /computer Open Calculator and calculate 12×8. The switch is shared with desktop; /电脑 is the Chinese alias.",
-            "release.newBrowser.title": "Inspect progress and guide the work",
-            "release.newBrowser.text": "Use /status for progress, /guide for new instructions and /computer stop to stop the task. Existing approvals and explicit task-scoped Yolo remain in effect.",
-            "release.newEconomy.title": "Read narrowly; avoid blind retries",
-            "release.newEconomy.text": "Load selected tool definitions and focused or incremental observations; batch known actions. Observe uncertain outcomes before deciding what to do next. Token savings have not been measured.",
-            "release.appContext.title": "Choose an app, then describe the task",
-            "release.appContext.text": "Use Add context → Attach application to search running local apps. Keep app identity with the task and observe the live interface before acting, with deduplication, draft restoration and bilingual labels.",
-            "release.ownUpdates.title": "Updates belong to ZenCode",
-            "release.ownUpdates.text": "Check ZenCode GitHub Releases without upstream minimum versions blocking startup. Checksums, signature checks and installation confirmation remain in place; Linux DEB/RPM use their package source.",
-            "release.desktopChecks.title": "Broader desktop checks",
-            "release.desktopChecks.text": "Main, preload and renderer type checks now run in the standard check. Fixes cover window lifecycle races, PDF byte export, network request adapters and update metadata typing.",
+            "release.voiceAlt": "ZenCode recording controls with Stop and transcribe, Cancel, and a red stop button next to Send.",
+            "release.voiceCaption": "Select Stop and transcribe or the red square to append text to your draft. Cancel discards the recording.",
+            "download.checksums": "Download SHA-256 checksums",
+            "release.vvoice.title": "Dictate, review, then send",
+            "release.vvoice.text": "Set up a ZenMux key with Qwen ASR access. Record up to 60 seconds. When you stop, ZenMux sends the audio to Qwen for transcription. Your draft stays editable until you send it.",
+            "release.vmedia.title": "Give Astra images and sound",
+            "release.vmedia.text": "Choose GPT-6.3 Astra on ZenMux and attach audio or video. ZenCode extracts up to nine timestamped frames and any decodable audio locally. Each file can be up to 64 MiB and three minutes long.",
+            "release.vmcp.title": "Choose MCP tools in chat",
+            "release.vmcp.text": "Open MCP in a conversation and choose a workspace tool. Edit the request in your draft. After you send it, the agent uses the existing approval rules and can use the result in its reply.",
+            "release.vprogress.title": "Track each upload stage",
+            "release.vprogress.text": "Separate percentages show local media processing, attachment upload and large requests including the prompt. At 100%, the app has handed the request to the network and is waiting for the model.",
+            "release.vcomposer.title": "See when recording is active",
+            "release.vcomposer.text": "A moving border highlights the composer. A waveform, timer and stop controls appear while you record. The border stays still when reduced motion is on.",
+            "release.vcompact.title": "Keep Send within reach",
+            "release.vcompact.text": "On narrow screens, computer and browser controls collapse to icons to leave room for the microphone and Send. The red stop button stays visible in both themes.",
+            "release.v47.title": "Astra connections and long chats",
+            "release.v47.text": "Fixed connection tests with the default reasoning setting. Interrupted image batches can resume in smaller groups, and context summaries are shorter.",
+            "release.v46.title": "Guide desktop tasks from Weixin",
+            "release.v46.text": "Computer control moved to Cua Driver. After pairing, use /computer to start work, /status to check progress and /guide to add instructions. Receive files in Weixin.",
             "release.history": "Explore earlier releases"
           }
         };
@@ -1163,6 +1175,8 @@
           if (!copy) return;
           currentLocale = locale;
           document.documentElement.lang = locale;
+          document.querySelector(".voice-preview img").src =
+            "media/dictation-" + (locale === "en" ? "en" : "zh") + "-3.14.48.png";
           document.title = copy["meta.title"];
           title.textContent = copy["meta.title"];
           description.content = copy["meta.description"];
