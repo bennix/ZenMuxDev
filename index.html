@@ -359,7 +359,7 @@
         </a>
         <nav aria-label="主导航" data-i18n-aria-label="nav.aria">
           <a href="#features" data-i18n="nav.features">产品特点</a>
-          <a href="#release" data-i18n="nav.release">3.14.49 更新</a>
+          <a href="#release" data-i18n="nav.release">3.14.50 更新</a>
           <a href="#download" class="cta" data-i18n="nav.download">下载</a>
           <a href="https://github.com/bennix/ZCode" data-i18n="nav.source">源码库</a>
         </nav>
@@ -369,7 +369,7 @@
 
     <main id="top">
       <div class="wrap hero">
-        <p class="kicker" data-i18n="hero.kicker">ZENCODE · 桌面版 3.14.49</p>
+        <p class="kicker" data-i18n="hero.kicker">ZENCODE · 桌面版 3.14.50</p>
         <h1 data-i18n="hero.title">把任务说清楚，
 把成果做出来。</h1>
         <p class="lede hero-statement" data-i18n="hero.statement">ZenCode 将编程、研究、分析与创作放进同一个 AI 工作台。选好工作目录，跟随引导明确目标，再让合适的模型和工具推进任务。</p>
@@ -377,9 +377,9 @@
           <h2 data-i18n="hero.foundationTitle">流程有引导，模型可选择，过程能接手。</h2>
           <p data-i18n="hero.foundationText">从普通对话开始，也可进入 WorkCoder、专业工作或创作。执行中继续对话补充要求；文件、修改和结果留在对应工作区，方便查看与验收。</p>
         </div>
-        <p class="lede" data-i18n="hero.lede">打开实时协作，说出指令。ZenCode 在静音超过 5 秒后自动转写和发送，并在小窗显示跨应用执行进度。</p>
+        <p class="lede" data-i18n="hero.lede">在输入框里边说边写，或打开实时协作，让 AI 按语音指令操作应用。Windows 版已内置中文离线转写。</p>
         <div class="actions">
-          <a class="primary" href="https://github.com/bennix/ZCode/releases/download/v3.14.49/ZenCode-3.14.49-mac-arm64.dmg" data-i18n="hero.download">下载 macOS 版 (Apple Silicon DMG)</a>
+          <a class="primary" href="https://github.com/bennix/ZCode/releases/download/v3.14.50/ZenCode-3.14.50-mac-arm64.dmg" data-i18n="hero.download">下载 macOS 版 (Apple Silicon DMG)</a>
           <a href="#download" data-i18n="hero.otherPlatforms">Windows / Linux 下载</a>
           <a href="#features" data-i18n="hero.features">查看功能</a>
         </div>
@@ -427,24 +427,26 @@
         <div class="wrap chapter">
           <p class="index" data-i18n="release.index">本次更新</p>
           <div>
-            <h2 data-i18n="release.title">3.14.49 · 实时协作与语音控制</h2>
-            <p class="prose" data-i18n="release.lede">在普通对话中打开「实时协作」，点击「开始监听并执行」。小窗随音量显示波形，停顿时显示倒计时，继续说话会重置计时。</p>
+            <h2 data-i18n="release.title">3.14.50 · 边说边写，离线转写</h2>
+            <p class="prose" data-i18n="release.lede">桌面端默认用 FunASR 在本机识别中文。点击输入框的麦克风，说话时就能看到文字。点击停止，将定稿插入草稿；点击取消，保留原文。</p>
             <figure class="voice-preview">
               <button class="showcase-image-button" type="button" data-viewer-caption="release.voiceCaption">
-                <img width="848" height="568" loading="lazy" data-i18n-alt="release.voiceAlt" src="media/live-voice-zh-3.14.49.png" alt="ZenCode 实时协作小窗，显示麦克风波形、五秒倒计时和急停按钮。"/>
+                <img width="848" height="568" loading="lazy" data-i18n-alt="release.voiceAlt" src="media/live-voice-zh-3.14.50.png" alt="实时协作小窗显示中文转写、音量波形、发送倒计时和急停按钮。"/>
               </button>
-              <figcaption data-i18n="release.voiceCaption">连续静音超过 5 秒后，语音经 ZenMux Qwen 转写并自动发送。执行过程中可继续说下一句。</figcaption>
+              <figcaption data-i18n="release.voiceCaption">在实时协作中点击「开始监听并执行」。连续静音超过 5 秒后，定稿自动发给当前任务。继续说话会重置倒计时。</figcaption>
             </figure>
             <div class="release-grid">
-              <article class="release-card"><h3 data-i18n="release.vvoice.title">按语音指令跨应用操作</h3><p data-i18n="release.vvoice.text">启用电脑控制后，当前任务可按语音指令打开和切换应用。小窗显示转写、工具进度和结果。系统权限和任务审批仍适用。</p></article>
-              <article class="release-card"><h3 data-i18n="release.vmedia.title">让 Astra 看画面、听声音</h3><p data-i18n="release.vmedia.text">选择 ZenMux 的 GPT-6.3 Astra，添加音频或视频。ZenCode 在本地从视频中提取最多 9 帧带时间戳的画面和可解码音轨。每份媒体限 64 MiB、3 分钟。</p></article>
-              <article class="release-card"><h3 data-i18n="release.vmcp.title">从对话里调用 MCP 工具</h3><p data-i18n="release.vmcp.text">在普通对话里打开 MCP，选择当前工作区已启用的工具。调用要求会填入草稿，方便补充参数。发送后，AI 按现有权限请求调用，结果会回到同一轮对话。</p></article>
-              <article class="release-card"><h3 data-i18n="release.vprogress.title">看清文件传到了哪一步</h3><p data-i18n="release.vprogress.text">本地媒体处理、附件上传和较大的 AI 请求分别显示百分比。发送进度包含提示词。到达 100% 表示本机已写出请求，接下来等待模型回复。</p></article>
-              <article class="release-card"><h3 data-i18n="release.vcomposer.title">随时急停，也可先预览</h3><p data-i18n="release.vcomposer.text">使用急停按钮或 Ctrl + Shift + F12 停止本次监听和执行。可选单窗口预览。每次监听最多 5 分钟或 20 条指令。</p></article>
-              <article class="release-card"><h3 data-i18n="release.vcompact.title">实验性双向音视频</h3><p data-i18n="release.vcompact.text">Gemini Live 和 OpenAI Realtime 可使用各自的官方密钥连接。跨应用自动分句使用已配置的 ZenMux。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vvoice.title">Windows 装好就能听写</h3><p data-i18n="release.vvoice.text">x64 与 ARM64 安装包都带有中文模型和运行环境，首次听写无需下载。ARM 电脑需 Windows 11 支持运行 x64 应用。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vmedia.title">macOS 和 Linux 按需安装</h3><p data-i18n="release.vmedia.text">打开「设置 → 常规 → 语音转写」，点击「安装 FunASR」。需 uv 或 Python 3.10–3.12。首次下载约 238 MB 模型及独立运行环境。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vmcp.title">自主选择转写引擎</h3><p data-i18n="release.vmcp.text">FunASR 在本机处理音频，即使识别失败也不会上传录音。手动选择 ZenMux Qwen 后，音频会发送到云端并使用你的额度。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vprogress.title">小窗固定在右上角</h3><p data-i18n="release.vprogress.text">切换应用或停止监听后，小窗仍留在右上角。可查看转写、工具进度和任务反馈。点击展开，主窗口恢复原来的大小和位置。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vcomposer.title">随时急停</h3><p data-i18n="release.vcomposer.text">点击「急停任务」或按 Ctrl + Shift + F12，可停止监听和执行。每次监听最多 5 分钟或 20 条指令。</p></article>
+              <article class="release-card"><h3 data-i18n="release.vcompact.title">从预览到执行</h3><p data-i18n="release.vcompact.text">单窗口预览只显示画面和转写。开启执行后，任务模型会收到定稿。跨应用操作与 MCP 工具调用仍遵循原有权限和审批。</p></article>
             </div>
             <details class="release-history"><summary data-i18n="release.history">查看此前版本更新</summary>
             <div class="release-grid">
+              <article class="release-card"><time datetime="2026-12-16">3.14.49 · 2026-12-16</time><h3 data-i18n="release.v49.title">实时协作与语音控制</h3><p data-i18n="release.v49.text">新增语音波形、静音断句、跨应用执行和急停。实验性双向音视频支持 Gemini Live 与 OpenAI Realtime。</p></article>
+              <article class="release-card"><time datetime="2026-12-15">3.14.48 · 2026-12-15</time><h3 data-i18n="release.v48.title">多媒体输入与工具调用</h3><p data-i18n="release.v48.text">Astra 支持音频和视频抽帧。可在对话中选择 MCP 工具，查看附件与提示词传输进度。</p></article>
               <article class="release-card"><time datetime="2026-12-12">3.14.47 · 2026-12-12</time><h3 data-i18n="release.v47.title">Astra 连接与长对话</h3><p data-i18n="release.v47.text">修正默认推理强度导致的连接测试错误。多图分析遇到截断时拆分续跑，压缩上下文时缩短摘要输出。</p></article>
               <article class="release-card"><time datetime="2026-12-03">3.14.46 · 2026-12-03</time><h3 data-i18n="release.v46.title">从微信引导电脑任务</h3><p data-i18n="release.v46.text">电脑控制改用 Cua Driver。配对后用 /computer 发起本机任务，用 /status 查进度，用 /guide 补充要求，还能取回文件。</p></article>
               <article class="release-card"><time datetime="2026-11-18">3.14.43 · 2026-11-18</time><h3 data-i18n="release.43.title">微信长程任务与文件交付</h3><p data-i18n="release.43.text">专属工作区、默认模型与思考强度、权限确认和任务 Yolo，修复续问及 PDF 回传。</p></article>
@@ -562,40 +564,40 @@
           <p class="index" data-i18n="download.index">下载</p>
           <h2 data-i18n="download.title">选择你的平台</h2>
           <p class="prose"><span data-i18n="download.lede">所有安装包与更新清单均来自 ZenCode 的 GitHub 正式发行版：</span>
-            <a href="https://github.com/bennix/ZCode/releases/tag/v3.14.49" data-i18n="download.releaseLink">ZenCode 3.14.49 Release</a>。
+            <a href="https://github.com/bennix/ZCode/releases/tag/v3.14.50" data-i18n="download.releaseLink">ZenCode 3.14.50 Release</a>。
           </p>
-          <p class="note" data-i18n="download.refreshNote">3.14.49 提供经 Apple 公证的 Mac 安装包，以及 Windows、Linux DEB 和 RPM 的 x64 与 ARM64 版本。</p>
-          <p><a href="https://github.com/bennix/ZCode/releases/download/v3.14.49/ZenCode-3.14.49-SHA256SUMS.txt" data-i18n="download.checksums">下载 SHA-256 校验清单</a></p>
+          <p class="note" data-i18n="download.refreshNote">3.14.50 提供经 Apple 公证的 Mac 安装包，以及 Windows、Linux DEB 和 RPM 的 x64 与 ARM64 版本。</p>
+          <p><a href="https://github.com/bennix/ZCode/releases/download/v3.14.50/ZenCode-3.14.50-SHA256SUMS.txt" data-i18n="download.checksums">下载 SHA-256 校验清单</a></p>
           <div class="download-grid">
             <div class="download-card featured" id="mac-download">
               <span class="download-badge" data-i18n="download.mac.badge">主力推荐 · 原生 Computer Use 最佳支持</span>
               <strong data-i18n="download.mac.title">macOS · Apple Silicon</strong>
               <small data-i18n="download.mac.note">ARM64 · Apple 已公证并装订，支持原生桌面控制与微信任务续接</small>
               <small data-i18n="download.intel.note">暂无 Intel Mac 安装包；目前仅提供 Apple Silicon 版。</small>
-              <div class="package-links"><a href="https://github.com/bennix/ZCode/releases/download/v3.14.49/ZenCode-3.14.49-mac-arm64.dmg" data-i18n="download.dmg">下载 macOS DMG (3.14.49)</a></div>
+              <div class="package-links"><a href="https://github.com/bennix/ZCode/releases/download/v3.14.50/ZenCode-3.14.50-mac-arm64.dmg" data-i18n="download.dmg">下载 macOS DMG (3.14.50)</a></div>
             </div>
             <div class="download-card" id="win-download">
               <strong data-i18n="download.win.title">Windows</strong>
-              <small data-i18n="download.win.note">x64 与 ARM64 安装程序</small>
+              <small data-i18n="download.win.note">内置中文离线转写。ARM64 需 Windows 11。</small>
               <div class="package-links">
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.49/ZenCode-3.14.49-win-x64.exe">x64</a>
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.49/ZenCode-3.14.49-win-arm64.exe">ARM64</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.50/ZenCode-3.14.50-win-x64.exe">x64</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.50/ZenCode-3.14.50-win-arm64.exe">ARM64</a>
               </div>
             </div>
             <div class="download-card" id="linux-x64-download">
               <strong data-i18n="download.linuxX64.title">Linux · x64</strong>
               <small data-i18n="download.linuxX64.note">DEB 与 RPM</small>
               <div class="package-links">
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.49/ZenCode-3.14.49-linux-amd64.deb">DEB</a>
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.49/ZenCode-3.14.49-linux-x86_64.rpm">RPM</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.50/ZenCode-3.14.50-linux-amd64.deb">DEB</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.50/ZenCode-3.14.50-linux-x86_64.rpm">RPM</a>
               </div>
             </div>
             <div class="download-card" id="linux-arm-download">
               <strong data-i18n="download.linuxArm.title">Linux · ARM64</strong>
               <small data-i18n="download.linuxArm.note">DEB 与 RPM</small>
               <div class="package-links">
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.49/ZenCode-3.14.49-linux-arm64.deb">DEB</a>
-                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.49/ZenCode-3.14.49-linux-aarch64.rpm">RPM</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.50/ZenCode-3.14.50-linux-arm64.deb">DEB</a>
+                <a href="https://github.com/bennix/ZCode/releases/download/v3.14.50/ZenCode-3.14.50-linux-aarch64.rpm">RPM</a>
               </div>
             </div>
           </div>
@@ -609,6 +611,7 @@
           <div>
             <h2 data-i18n="faq.title">常见问题</h2>
             <details><summary data-i18n="faq.cost.q">使用 ZenCode 要花钱吗？</summary><p data-i18n="faq.cost.a">ZenCode 连接 ZenMux。你需要自己的 API Key，可使用订阅或按量付费 Key；模型覆盖、配额与费用以 ZenMux 账户和套餐规则为准。通过本页邀请链接注册 ZenMux，作者可能获得推广奖励或额度；价格、奖励资格及结算以 ZenMux 现行规则为准。</p><p class="referral-links"><a href="https://zenmux.ai/invite/GBQMC5" rel="sponsored noopener noreferrer" data-i18n="referral.link">ZenMux 邀请注册（可选）</a> · <a href="https://zenmux.ai/docs/guide/pay-as-you-go.html" rel="noopener noreferrer" data-i18n="referral.rules">ZenMux 计费规则</a></p></details>
+            <details><summary data-i18n="faq.mic.q">macOS 的麦克风提示提到 ZenMux，录音会上传吗？</summary><p data-i18n="faq.mic.a">3.14.50 的权限弹窗沿用了旧版说明。默认的 FunASR 在本机识别，只有在「设置 → 常规 → 语音转写」选择 ZenMux Qwen 才会上传听写录音。开启「监听并执行」后，定稿文字会自动发给当前任务的模型。</p></details>
             <details><summary data-i18n="faq.data.q">文件和密钥会发到哪里？</summary><p data-i18n="faq.data.a">文件保留在对应工作区，API Key 加密保存在本机。模型请求会发送到 ZenMux。</p></details>
             <details><summary data-i18n="faq.dispatch.q">调度模型会自动创建子 Agent 吗？</summary><p data-i18n="faq.dispatch.a">不会。调度模型为新任务选择执行模型；子 Agent 的创建由当前任务和用户控制。</p></details>
             <details><summary data-i18n="faq.tokens.q">切换模型一定能节省 Token 吗？</summary><p data-i18n="faq.tokens.a">不能保证固定节省。工具输出精简会保留可找回的原文，会话也可共享已提交历史；实际 Token、费用与缓存效果仍取决于内容及模型供应商。</p></details>
@@ -672,15 +675,15 @@
             "language.aria": "切换为 English",
             "nav.aria": "主导航",
             "nav.features": "产品特点",
-            "nav.release": "3.14.49 更新",
+            "nav.release": "3.14.50 更新",
             "nav.download": "下载",
             "nav.source": "源码库",
-            "hero.kicker": "ZENCODE · 桌面版 3.14.49",
+            "hero.kicker": "ZENCODE · 桌面版 3.14.50",
             "hero.title": "把任务说清楚，\n把成果做出来。",
             "hero.statement": "ZenCode 将编程、研究、分析与创作放进同一个 AI 工作台。选好工作目录，跟随引导明确目标，再让合适的模型和工具推进任务。",
             "hero.foundationTitle": "流程有引导，模型可选择，过程能接手。",
             "hero.foundationText": "从普通对话开始，也可进入 WorkCoder、专业工作或创作。执行中继续对话补充要求；文件、修改和结果留在对应工作区，方便查看与验收。",
-            "hero.lede": "打开实时协作，说出指令。ZenCode 在静音超过 5 秒后自动转写和发送，并在小窗显示跨应用执行进度。",
+            "hero.lede": "在输入框里边说边写，或打开实时协作，让 AI 按语音指令操作应用。Windows 版已内置中文离线转写。",
             "hero.download": "下载 macOS 版 (Apple Silicon DMG)",
             "hero.otherPlatforms": "Windows / Linux 下载",
             "hero.platformNote": "macOS Apple Silicon 已通过 Apple 公证。Windows 与 Linux 提供 x64 / ARM64 安装包；Linux 可选 DEB 或 RPM。",
@@ -731,18 +734,18 @@
             "download.index": "下载",
             "download.title": "选择你的平台",
             "download.lede": "所有安装包与更新清单均来自 ZenCode 的 GitHub 正式发行版：",
-            "download.releaseLink": "ZenCode 3.14.49 Release",
-            "download.refreshNote": "3.14.49 提供经 Apple 公证的 Mac 安装包，以及 Windows、Linux DEB 和 RPM 的 x64 与 ARM64 版本。",
+            "download.releaseLink": "ZenCode 3.14.50 Release",
+            "download.refreshNote": "3.14.50 提供经 Apple 公证的 Mac 安装包，以及 Windows、Linux DEB 和 RPM 的 x64 与 ARM64 版本。",
             "download.mac.badge": "主力推荐 · 原生 Computer Use 最佳支持",
             "download.mac.title": "macOS · Apple Silicon",
             "download.mac.note": "ARM64 · Apple 已公证并装订，支持原生桌面控制与微信任务续接",
             "download.win.title": "Windows",
-            "download.win.note": "x64 与 ARM64 安装程序",
+            "download.win.note": "内置中文离线转写。ARM64 需 Windows 11。",
             "download.linuxX64.title": "Linux · x64",
             "download.linuxX64.note": "DEB 与 RPM",
             "download.linuxArm.title": "Linux · ARM64",
             "download.linuxArm.note": "DEB 与 RPM",
-            "download.dmg": "下载 macOS DMG (3.14.49)",
+            "download.dmg": "下载 macOS DMG (3.14.50)",
             "download.note": "推荐使用 macOS (Apple Silicon) 以获得最完整的原生 Computer Use 体验；Windows 和 Linux 的原生 Computer Use 可用性取决于图形会话与系统权限。",
             "faq.index": "常见问题",
             "faq.title": "常见问题",
@@ -750,6 +753,8 @@
             "faq.cost.a": "ZenCode 连接 ZenMux。你需要自己的 API Key，可使用订阅或按量付费 Key；模型覆盖、配额与费用以 ZenMux 账户和套餐规则为准。通过本页邀请链接注册 ZenMux，作者可能获得推广奖励或额度；价格、奖励资格及结算以 ZenMux 现行规则为准。",
             "referral.link": "ZenMux 邀请注册（可选）",
             "referral.rules": "ZenMux 计费规则",
+            "faq.mic.q": "macOS 的麦克风提示提到 ZenMux，录音会上传吗？",
+            "faq.mic.a": "3.14.50 的权限弹窗沿用了旧版说明。默认的 FunASR 在本机识别，只有在「设置 → 常规 → 语音转写」选择 ZenMux Qwen 才会上传听写录音。开启「监听并执行」后，定稿文字会自动发给当前任务的模型。",
             "faq.data.q": "文件和密钥会发到哪里？",
             "faq.data.a": "文件保留在对应工作区，API Key 加密保存在本机。模型请求会发送到 ZenMux。",
             "faq.dispatch.q": "调度模型会自动创建子 Agent 吗？",
@@ -762,7 +767,7 @@
             "faq.source.a": "源码与发行版维护在 bennix/ZCode，产品基于开源 ZCode 开发。",
             "hero.videoNote": "这是代码制作的功能示意，不是实时录屏。画面上的字只来自已写明的产品行为：从微信继续桌面上的同一任务，并在同一任务和会话里查看进度、续接工作并收取文件。这段片子不演示原生 Computer Use，也不演示模型调度。",
             "release.index": "本次更新",
-            "release.title": "3.14.49 · 实时协作与语音控制",
+            "release.title": "3.14.50 · 边说边写，离线转写",
             "release.41.title": "专业工作与工程流程",
             "release.41.text": "按需加载专业技能，引导需求、规划、实现、测试、审查和发布。按 ZenMux 模型成本档位选择模型，可选启用 Chrome DevTools。实际 Token 用量随任务而异。",
             "release.40.title": "降低模型请求开销",
@@ -773,7 +778,7 @@
             "release.38.text": "工作区按描述任务、确认协作、执行验收展开；创作按想法、素材、确认生成、结果修改推进。设计先定用途、内容结构与视觉规则，返回保留草稿，人偶按需打开。",
             "release.37.title": "内置 TokenEconomizer",
             "release.37.text": "通过跨会话环境观察、未用 MCP 工具重复描述去重和重复失败提醒，减少无效工作。默认启用，不额外调用模型或禁用工具；实际 Token 节省尚未测量。",
-            "release.lede": "在普通对话中打开「实时协作」，点击「开始监听并执行」。小窗随音量显示波形，停顿时显示倒计时，继续说话会重置计时。",
+            "release.lede": "桌面端默认用 FunASR 在本机识别中文。点击输入框的麦克风，说话时就能看到文字。点击停止，将定稿插入草稿；点击取消，保留原文。",
             "release.26.title": "IDE 与任务引导",
             "release.26.text": "更新 IDE 主题和全屏布局，并改进任务创建与多 Agent 引导。",
             "release.29.title": "原生 Computer Use",
@@ -879,21 +884,25 @@
             "workflow.test": "运行测试",
             "workflow.review": "审查改动",
             "workflow.ship": "检查与发布",
-            "release.voiceAlt": "ZenCode 实时协作小窗，显示麦克风波形、五秒倒计时和急停按钮。",
-            "release.voiceCaption": "连续静音超过 5 秒后，语音经 ZenMux Qwen 转写并自动发送。执行过程中可继续说下一句。",
+            "release.voiceAlt": "实时协作小窗显示中文转写、音量波形、发送倒计时和急停按钮。",
+            "release.voiceCaption": "在实时协作中点击「开始监听并执行」。连续静音超过 5 秒后，定稿自动发给当前任务。继续说话会重置倒计时。",
             "download.checksums": "下载 SHA-256 校验清单",
-            "release.vvoice.title": "按语音指令跨应用操作",
-            "release.vvoice.text": "启用电脑控制后，当前任务可按语音指令打开和切换应用。小窗显示转写、工具进度和结果。系统权限和任务审批仍适用。",
-            "release.vmedia.title": "让 Astra 看画面、听声音",
-            "release.vmedia.text": "选择 ZenMux 的 GPT-6.3 Astra，添加音频或视频。ZenCode 在本地从视频中提取最多 9 帧带时间戳的画面和可解码音轨。每份媒体限 64 MiB、3 分钟。",
-            "release.vmcp.title": "从对话里调用 MCP 工具",
-            "release.vmcp.text": "在普通对话里打开 MCP，选择当前工作区已启用的工具。调用要求会填入草稿，方便补充参数。发送后，AI 按现有权限请求调用，结果会回到同一轮对话。",
-            "release.vprogress.title": "看清文件传到了哪一步",
-            "release.vprogress.text": "本地媒体处理、附件上传和较大的 AI 请求分别显示百分比。发送进度包含提示词。到达 100% 表示本机已写出请求，接下来等待模型回复。",
-            "release.vcomposer.title": "随时急停，也可先预览",
-            "release.vcomposer.text": "使用急停按钮或 Ctrl + Shift + F12 停止本次监听和执行。可选单窗口预览。每次监听最多 5 分钟或 20 条指令。",
-            "release.vcompact.title": "实验性双向音视频",
-            "release.vcompact.text": "Gemini Live 和 OpenAI Realtime 可使用各自的官方密钥连接。跨应用自动分句使用已配置的 ZenMux。",
+            "release.vvoice.title": "Windows 装好就能听写",
+            "release.vvoice.text": "x64 与 ARM64 安装包都带有中文模型和运行环境，首次听写无需下载。ARM 电脑需 Windows 11 支持运行 x64 应用。",
+            "release.vmedia.title": "macOS 和 Linux 按需安装",
+            "release.vmedia.text": "打开「设置 → 常规 → 语音转写」，点击「安装 FunASR」。需 uv 或 Python 3.10–3.12。首次下载约 238 MB 模型及独立运行环境。",
+            "release.vmcp.title": "自主选择转写引擎",
+            "release.vmcp.text": "FunASR 在本机处理音频，即使识别失败也不会上传录音。手动选择 ZenMux Qwen 后，音频会发送到云端并使用你的额度。",
+            "release.vprogress.title": "小窗固定在右上角",
+            "release.vprogress.text": "切换应用或停止监听后，小窗仍留在右上角。可查看转写、工具进度和任务反馈。点击展开，主窗口恢复原来的大小和位置。",
+            "release.vcomposer.title": "随时急停",
+            "release.vcomposer.text": "点击「急停任务」或按 Ctrl + Shift + F12，可停止监听和执行。每次监听最多 5 分钟或 20 条指令。",
+            "release.vcompact.title": "从预览到执行",
+            "release.vcompact.text": "单窗口预览只显示画面和转写。开启执行后，任务模型会收到定稿。跨应用操作与 MCP 工具调用仍遵循原有权限和审批。",
+            "release.v49.title": "实时协作与语音控制",
+            "release.v49.text": "新增语音波形、静音断句、跨应用执行和急停。实验性双向音视频支持 Gemini Live 与 OpenAI Realtime。",
+            "release.v48.title": "多媒体输入与工具调用",
+            "release.v48.text": "Astra 支持音频和视频抽帧。可在对话中选择 MCP 工具，查看附件与提示词传输进度。",
             "release.v47.title": "Astra 连接与长对话",
             "release.v47.text": "修正默认推理强度导致的连接测试错误。多图分析遇到截断时拆分续跑，压缩上下文时缩短摘要输出。",
             "release.v46.title": "从微信引导电脑任务",
@@ -931,12 +940,12 @@
             "nav.release": "What's new",
             "nav.download": "Download",
             "nav.source": "Source",
-            "hero.kicker": "ZENCODE · DESKTOP 3.14.49",
+            "hero.kicker": "ZENCODE · DESKTOP 3.14.50",
             "hero.title": "Define the task.\nDeliver the work.",
             "hero.statement": "ZenCode brings coding, research, analysis and creation into one AI workspace. Choose a working directory, define your goal with guided steps, then put the right models and tools to work.",
             "hero.foundationTitle": "Guided workflows. Your choice of models. Room to steer.",
             "hero.foundationText": "Start a conversation or open WorkCoder, Professional work or Creation. Add instructions as the task runs, then review files, changes and results in the relevant workspace.",
-            "hero.lede": "Open Live assist and speak a command. ZenCode transcribes and sends it after more than five seconds of silence. Follow each action in the compact window.",
+            "hero.lede": "Dictate a draft, or open Live assist to control apps by voice. Windows includes offline Mandarin transcription.",
             "hero.download": "Download for macOS (Apple Silicon DMG)",
             "hero.otherPlatforms": "Windows / Linux builds",
             "hero.platformNote": "Notarized for macOS Apple Silicon. Windows and Linux installers are available for x64 and ARM64, with DEB and RPM options for Linux.",
@@ -987,18 +996,18 @@
             "download.index": "DOWNLOAD",
             "download.title": "Choose your platform",
             "download.lede": "Installers and update manifests are published in the official ZenCode GitHub release:",
-            "download.releaseLink": "ZenCode 3.14.49 release",
-            "download.refreshNote": "3.14.49 includes a notarized Apple Silicon DMG and x64 and ARM64 installers for Windows, Linux DEB and Linux RPM.",
+            "download.releaseLink": "ZenCode 3.14.50 release",
+            "download.refreshNote": "3.14.50 includes a notarized Apple Silicon DMG and x64 and ARM64 installers for Windows, Linux DEB and Linux RPM.",
             "download.mac.badge": "Flagship · Best for Native Computer Use",
             "download.mac.title": "macOS · Apple Silicon",
             "download.mac.note": "ARM64 · Notarized and stapled, with native desktop control and WeChat task continuity",
             "download.win.title": "Windows",
-            "download.win.note": "x64 and ARM64 installers",
+            "download.win.note": "Offline Mandarin included. ARM64 requires Windows 11.",
             "download.linuxX64.title": "Linux · x64",
             "download.linuxX64.note": "DEB and RPM",
             "download.linuxArm.title": "Linux · ARM64",
             "download.linuxArm.note": "DEB and RPM",
-            "download.dmg": "Download macOS DMG (3.14.49)",
+            "download.dmg": "Download macOS DMG (3.14.50)",
             "download.note": "macOS (Apple Silicon) is the primary recommended platform for full native Computer Use; Windows and Linux availability depends on the graphical session and system permissions.",
             "faq.index": "FAQ",
             "faq.title": "Frequently asked questions",
@@ -1006,6 +1015,8 @@
             "faq.cost.a": "ZenCode connects to ZenMux. Bring your own subscription or pay-as-you-go API key; model access, quotas, and charges follow your ZenMux account and plan. If you sign up through an invitation link on this page, the author may receive referral rewards or credits; pricing, eligibility, and billing follow ZenMux’s current terms.",
             "referral.link": "ZenMux invitation sign-up (optional)",
             "referral.rules": "ZenMux billing rules",
+            "faq.mic.q": "Why does the macOS microphone prompt mention ZenMux?",
+            "faq.mic.a": "Version 3.14.50 still shows the old permission text. FunASR processes audio on your device by default. Dictation audio is uploaded only if you select ZenMux Qwen in Settings → General → Speech transcription. When you choose Listen and run commands, the final text goes to the current task’s model.",
             "faq.data.q": "Where do files and keys go?",
             "faq.data.a": "Files stay in their workspace, and the API key is encrypted locally. Model requests are sent to ZenMux.",
             "faq.dispatch.q": "Does the dispatch model automatically create child agents?",
@@ -1018,7 +1029,7 @@
             "faq.source.a": "Source and releases are maintained in bennix/ZCode, based on the open-source ZCode project.",
             "hero.videoNote": "This is a code-built illustration, not a screen recording. On-screen words quote documented behavior: continue the same desktop task from WeChat, then in that same task and session see progress, continue the work, and receive a file. This cut does not demonstrate native Computer Use or model dispatch.",
             "release.index": "This release",
-            "release.title": "3.14.49 · Live assist and voice control",
+            "release.title": "3.14.50 · Live dictation on your device",
             "release.41.title": "Professional and engineering workflows",
             "release.41.text": "Load relevant skills on demand and follow requirements, planning, implementation, testing, review and release guidance. Choose models by ZenMux cost tier and optionally enable Chrome DevTools. Token usage varies by task.",
             "release.40.title": "Lower model request overhead",
@@ -1029,7 +1040,7 @@
             "release.38.text": "Describe the task, review the team, then run and review. Creation moves from idea and materials to generation and refinement. Define the purpose, content and visual rules before designing. Going back preserves drafts, and pose editing opens on demand.",
             "release.37.title": "Built-in TokenEconomizer",
             "release.37.text": "Local cross-session environment observations, duplicate-description reduction for unused MCP tools, and bounded failure-loop reminders. Enabled by default, without extra model calls or disabled tools. Actual token savings have not been measured.",
-            "release.lede": "Open Live assist from a conversation and select Listen and run commands. The waveform follows your voice. The pause countdown resets when you speak again.",
+            "release.lede": "ZenCode now uses FunASR on your device by default. Tap the microphone to see Mandarin text as you speak. Stop to insert it into your draft, or cancel to keep the original.",
             "release.26.title": "IDE and task guidance",
             "release.26.text": "Updated IDE themes and full-screen layout, with improved task creation and multi-agent onboarding.",
             "release.29.title": "Native Computer Use",
@@ -1135,21 +1146,25 @@
             "workflow.test": "Run tests",
             "workflow.review": "Review changes",
             "workflow.ship": "Check and ship",
-            "release.voiceAlt": "ZenCode Live assist showing the microphone waveform, pause countdown and Stop task button.",
-            "release.voiceCaption": "After more than five seconds of silence, ZenMux Qwen transcribes the command and ZenCode sends it automatically. You can keep speaking while the task runs.",
+            "release.voiceAlt": "Live assist showing a Mandarin transcript, waveform, countdown and Stop task button.",
+            "release.voiceCaption": "In Live assist, choose Listen and run commands. After more than 5 seconds of silence, the task receives the final text. Speaking again resets the countdown.",
             "download.checksums": "Download SHA-256 checksums",
-            "release.vvoice.title": "Run voice commands across apps",
-            "release.vvoice.text": "With computer control enabled, a task can open and switch apps as instructed. The compact window shows the transcript, tool activity and result. System permissions and task approvals still apply.",
-            "release.vmedia.title": "Give Astra images and sound",
-            "release.vmedia.text": "Choose GPT-6.3 Astra on ZenMux and attach audio or video. ZenCode extracts up to nine timestamped frames and any decodable audio locally. Each file can be up to 64 MiB and three minutes long.",
-            "release.vmcp.title": "Choose MCP tools in chat",
-            "release.vmcp.text": "Open MCP in a conversation and choose a workspace tool. Edit the request in your draft. After you send it, the agent uses the existing approval rules and can use the result in its reply.",
-            "release.vprogress.title": "Track each upload stage",
-            "release.vprogress.text": "Separate percentages show local media processing, attachment upload and large requests including the prompt. At 100%, the app has handed the request to the network and is waiting for the model.",
-            "release.vcomposer.title": "Stop at any time or start with a preview",
-            "release.vcomposer.text": "Use Stop task or Ctrl + Shift + F12 to stop listening and execution. A single-window preview is available. Each session lasts up to five minutes or 20 commands.",
-            "release.vcompact.title": "Experimental two-way audio and video",
-            "release.vcompact.text": "Gemini Live and OpenAI Realtime can connect using their respective official keys. Automatic cross-app voice commands use your configured ZenMux account.",
+            "release.vvoice.title": "Ready with Windows setup",
+            "release.vvoice.text": "Both installers include the Mandarin model and runtime. No first-use download is needed. ARM devices require Windows 11 with x64 app emulation.",
+            "release.vmedia.title": "Install on macOS or Linux",
+            "release.vmedia.text": "Go to Settings → General → Speech recognition and choose Install FunASR. You need uv or Python 3.10–3.12. Setup downloads a 238 MB model and an isolated runtime.",
+            "release.vmcp.title": "Choose how to transcribe",
+            "release.vmcp.text": "FunASR keeps audio on your device even if recognition fails. Switching to ZenMux Qwen sends recordings to the cloud and uses your quota.",
+            "release.vprogress.title": "Keep controls in view",
+            "release.vprogress.text": "The panel stays in the upper right when you switch apps or stop listening. See the transcript, tool activity and results. Expand to restore the original window.",
+            "release.vcomposer.title": "Stop task at any time",
+            "release.vcomposer.text": "Click Stop task or press Ctrl + Shift + F12 to stop listening and execution. Each session lasts up to 5 minutes or 20 commands.",
+            "release.vcompact.title": "Preview before you act",
+            "release.vcompact.text": "A single-window preview shows the window and transcript. Enable execution to send final text to the task model. App control and MCP tools follow existing permissions and approvals.",
+            "release.v49.title": "Live assist and voice control",
+            "release.v49.text": "Added a live waveform, pause detection, cross-app commands and emergency stop. Experimental streaming supports Gemini Live and OpenAI Realtime.",
+            "release.v48.title": "Media input and tools",
+            "release.v48.text": "Added Astra audio and sampled video frames, in-chat MCP tool selection, and upload progress for files and prompts.",
             "release.v47.title": "Astra connections and long chats",
             "release.v47.text": "Fixed connection tests with the default reasoning setting. Interrupted image batches can resume in smaller groups, and context summaries are shorter.",
             "release.v46.title": "Guide desktop tasks from Weixin",
@@ -1176,7 +1191,7 @@
           currentLocale = locale;
           document.documentElement.lang = locale;
           document.querySelector(".voice-preview img").src =
-            "media/live-voice-" + (locale === "en" ? "en" : "zh") + "-3.14.49.png";
+            "media/live-voice-" + (locale === "en" ? "en" : "zh") + "-3.14.50.png";
           document.title = copy["meta.title"];
           title.textContent = copy["meta.title"];
           description.content = copy["meta.description"];
